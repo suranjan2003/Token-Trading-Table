@@ -1,0 +1,11 @@
+node_modules
+.git
+.env*.local
+*.log
+.DS_Store
+screenshots
+*.md
+setup.bat
+setup.sh
+deploy.bat
+deploy.sh
